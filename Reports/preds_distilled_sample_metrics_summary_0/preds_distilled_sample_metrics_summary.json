@@ -1,0 +1,22 @@
+{
+  "file": "preds_distilled_sample.jsonl",
+  "num_examples": 200,
+  "avg_rouge1_f1": 0.14672917045486567,
+  "avg_rouge2_f1": 0.018511865759107366,
+  "avg_rougeL_f1": 0.08968318852681766,
+  "avg_bertscore_f1": -0.20360891717748017,
+  "by_region": {
+    "rouge1_f1": {
+      "general": 0.14672917045486567
+    },
+    "rouge2_f1": {
+      "general": 0.018511865759107366
+    },
+    "rougeL_f1": {
+      "general": 0.08968318852681766
+    },
+    "bertscore_f1": {
+      "general": -0.20360891717748017
+    }
+  }
+}
